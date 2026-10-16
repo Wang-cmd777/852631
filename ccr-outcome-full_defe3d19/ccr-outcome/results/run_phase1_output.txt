@@ -1,0 +1,16 @@
+数据加载：n=67, 正例=36, 正例率=0.537
+
+按 Company 分布：
+                                         n    relief
+Company                                             
+EXPERIAN INFORMATION SERVICES, INC.     25  0.040000
+EQUIFAX, INC.                           21  0.714286
+TRANSUNION INTERMEDIATE HOLDINGS, INC.  21  0.952381
+
+LOOCV 评估（n=67）：
+        方法      准确率      平衡准确率      F1      MCC    用时(s)
+  majority    0.537      0.500   0.699    0.000      0.2
+           自助 95% CI: [0.418, 0.657]
+      rule    0.194      0.190   0.250   -0.621      0.2
+
+bundle 已保存: /workspace/0ace1cfb-7176-4c04-bc6d-53b832e70399/work/output/ccr-outcome/src/../artifacts/phase1_bundle.joblib

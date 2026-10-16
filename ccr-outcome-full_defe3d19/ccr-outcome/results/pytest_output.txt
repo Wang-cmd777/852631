@@ -1,0 +1,20 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.16, pytest-9.0.3, pluggy-1.6.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/0ace1cfb-7176-4c04-bc6d-53b832e70399/work/output/ccr-outcome
+plugins: anyio-4.15.1, platformdirs-4.12.4
+collecting ... collected 11 items
+
+tests/test_project.py::test_parser_column_count PASSED                   [  9%]
+tests/test_project.py::test_parser_drops_ragged PASSED                   [ 18%]
+tests/test_project.py::test_target_semantics PASSED                      [ 27%]
+tests/test_project.py::test_non_binary_response_dropped PASSED           [ 36%]
+tests/test_project.py::test_has_public_response_flag PASSED              [ 45%]
+tests/test_project.py::test_encoder_determinism PASSED                   [ 54%]
+tests/test_project.py::test_encoder_unseen_category PASSED               [ 63%]
+tests/test_project.py::test_majority_baseline_frequency PASSED           [ 72%]
+tests/test_project.py::test_rule_baseline_interface PASSED               [ 81%]
+tests/test_project.py::test_predict_service_missing_field PASSED         [ 90%]
+tests/test_project.py::test_predict_service_injection PASSED             [100%]
+
+============================== 11 passed in 1.54s ==============================
